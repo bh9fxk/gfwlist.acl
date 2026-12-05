@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-11-28T17:31:57.113003+08:00
+# Date: 2026-12-05T17:54:14.767103+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -287,6 +287,7 @@
 (^|\.)btc\.com
 (^|\.)r-pool\.net
 (^|\.)w-pool\.com
+(^|\.)xn--tiq30f9x7a5ym3tz\.com
 (^|\.)xn--kcrv3utim32hx9f6qe\.com
 (^|\.)xn--1jqvh729avzfcy2d8ummib\.com
 (^|\.)xn--9iqy04a7fi01l\.com
@@ -3318,6 +3319,7 @@ iipdigital\.usembassy\.gov
 (^|\.)pursuestar\.com
 (^|\.)pximg\.net
 (^|\.)python\.com\.tw
+(^|\.)qgcmz\.com
 (^|\.)qingse\.one
 (^|\.)qobuz\.com
 (^|\.)quakemachinex\.com
@@ -4134,6 +4136,7 @@ iipdigital\.usembassy\.gov
 (^|\.)vrchat\.com
 (^|\.)vrporn\.com
 (^|\.)vtunnel\.com
+(^|\.)waifulabs\.com
 (^|\.)womany\.net
 (^|\.)wallhaven\.cc
 (^|\.)wtfpass\.com
