@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-05T17:54:14.767103+08:00
+# Date: 2026-12-12T01:15:35.150878+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.acl
 #
 
@@ -1394,6 +1394,7 @@ iipdigital\.usembassy\.gov
 (^|\.)axureformac\.com
 (^|\.)azirevpn\.com
 (^|\.)boxun.+\.azurewebsites\.net
+(^|\.)buygpt\.pro
 (^|\.)boylove\.cc
 (^|\.)blue-plus\.net
 (^|\.)briarproject\.org
@@ -1563,6 +1564,7 @@ iipdigital\.usembassy\.gov
 (^|\.)bvpn\.com
 (^|\.)bwh1\.net
 (^|\.)bypasscensorship\.org
+(^|\.)cohere\.com
 (^|\.)cnyes\.com
 (^|\.)cmoney\.tw
 (^|\.)cmmedia\.com\.tw
