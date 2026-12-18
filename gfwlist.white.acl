@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-12T01:15:35.150878+08:00
+# Date: 2026-12-18T15:26:15.085489+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -2769,6 +2769,7 @@ iipdigital\.usembassy\.gov
 (^|\.)lzjscript\.com
 (^|\.)lzmtnews\.org
 (^|\.)leonardo\.ai
+(^|\.)mobilism\.org
 (^|\.)my-formosa\.com\.tw
 (^|\.)moneynet\.com\.tw
 (^|\.)master-insight\.com
