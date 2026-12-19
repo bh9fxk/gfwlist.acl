@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-18T15:26:15.085489+08:00
+# Date: 2026-12-19T15:07:37.048449+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -1937,6 +1937,7 @@ iipdigital\.usembassy\.gov
 (^|\.)dwnews\.net
 (^|\.)dynawebinc\.com
 (^|\.)dysfz\.cc
+(^|\.)ehgt\.org
 (^|\.)e-info\.org\.tw
 (^|\.)movie\.eroterest\.net
 (^|\.)edigest\.hk
@@ -2449,6 +2450,7 @@ iipdigital\.usembassy\.gov
 (^|\.)hyperrate\.com
 (^|\.)hypothes\.is
 (^|\.)ebook\.hyread\.com\.tw
+(^|\.)itsacg\.com
 (^|\.)ipac\.global
 (^|\.)infosec\.exchange
 (^|\.)investing\.com
@@ -2944,6 +2946,7 @@ iipdigital\.usembassy\.gov
 (^|\.)myparagliding\.com
 (^|\.)mypopescu\.com
 (^|\.)myspacecdn\.com
+(^|\.)nhentai\.com
 (^|\.)nextapple\.com
 (^|\.)njavtv\.com
 (^|\.)njav\.tv
@@ -4437,7 +4440,6 @@ iipdigital\.usembassy\.gov
 [bypass_list]
 
 (^|\.)www\.gov\.tw
-(^|\.).+\.tokenplus\.app
 (^|\.)firebase-settings\.crashlytics\.com
 (^|\.)www\.typepad\.com
 (^|\.)static\.typepad\.com
