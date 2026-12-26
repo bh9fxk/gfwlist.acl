@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-19T15:07:37.048449+08:00
+# Date: 2026-12-26T15:54:54.865877+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -4142,6 +4142,7 @@ iipdigital\.usembassy\.gov
 (^|\.)vrchat\.com
 (^|\.)vrporn\.com
 (^|\.)vtunnel\.com
+(^|\.)welib\.gl
 (^|\.)waifulabs\.com
 (^|\.)womany\.net
 (^|\.)wallhaven\.cc
