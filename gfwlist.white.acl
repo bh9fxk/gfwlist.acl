@@ -1,6 +1,6 @@
 #
 # Home: https://github.com/NateScarlet/gfwlist.acl
-# Date: 2026-12-26T15:54:54.865877+08:00
+# Date: 2026-12-27T15:54:50.362731+08:00
 # URL: https://raw.githubusercontent.com/NateScarlet/gfwlist.acl/master/gfwlist.white.acl
 #
 
@@ -1220,6 +1220,8 @@ iipdigital\.usembassy\.gov
 (^|\.)9bis\.com
 (^|\.)9bis\.net
 (^|\.)9news\.com\.au
+(^|\.)anntw\.com
+(^|\.)asiatimes\.com
 (^|\.)aicu\.cc
 (^|\.)livingatlas\.arcgis\.com
 (^|\.)basemaps\.arcgis\.com
@@ -1394,6 +1396,8 @@ iipdigital\.usembassy\.gov
 (^|\.)axureformac\.com
 (^|\.)azirevpn\.com
 (^|\.)boxun.+\.azurewebsites\.net
+(^|\.)businessinsider\.jp
+(^|\.)bunshun\.jp
 (^|\.)buygpt\.pro
 (^|\.)boylove\.cc
 (^|\.)blue-plus\.net
@@ -1564,6 +1568,11 @@ iipdigital\.usembassy\.gov
 (^|\.)bvpn\.com
 (^|\.)bwh1\.net
 (^|\.)bypasscensorship\.org
+(^|\.)chugoku-np\.co\.jp
+(^|\.)chibanippo\.co\.jp
+(^|\.)chiangraitimes\.com
+(^|\.)cdns\.com\.tw
+(^|\.)cnews\.com\.tw
 (^|\.)cohere\.com
 (^|\.)cnyes\.com
 (^|\.)cmoney\.tw
@@ -1812,6 +1821,7 @@ iipdigital\.usembassy\.gov
 (^|\.)ifan\.cz\.cc
 (^|\.)mike\.cz\.cc
 (^|\.)nic\.cz\.cc
+(^|\.)diamond\.jp
 (^|\.)danmakus\.com
 (^|\.)duck\.ai
 (^|\.)dh\.net
@@ -2173,6 +2183,8 @@ iipdigital\.usembassy\.gov
 (^|\.)fw\.cm
 (^|\.)fxcm-chinese\.com
 (^|\.)f95zone\.to
+(^|\.)gunosy\.com
+(^|\.)globalnewstv\.com\.tw
 (^|\.)greenbean\.media
 (^|\.)gamma\.app
 (^|\.)c\.go-mpulse\.net
@@ -2313,6 +2325,7 @@ iipdigital\.usembassy\.gov
 (^|\.)gumroad\.com
 (^|\.)gunsamerica\.com
 ^gvlib\.com
+(^|\.)hokkaido-np\.co\.jp
 (^|\.)hkfeature\.com
 (^|\.)hkcourtnews\.com
 (^|\.)hkcitycreation\.com
@@ -2450,6 +2463,8 @@ iipdigital\.usembassy\.gov
 (^|\.)hyperrate\.com
 (^|\.)hypothes\.is
 (^|\.)ebook\.hyread\.com\.tw
+(^|\.)jbpress\.ismedia\.jp
+(^|\.)i-meihua\.com
 (^|\.)itsacg\.com
 (^|\.)ipac\.global
 (^|\.)infosec\.exchange
@@ -2574,6 +2589,7 @@ iipdigital\.usembassy\.gov
 (^|\.)ixquick\.com
 (^|\.)iyouport\.com
 (^|\.)iyouport\.org
+(^|\.)j-cast\.com
 (^|\.)ga\.jspm\.io
 (^|\.)javchu\.com
 (^|\.)jkforum\.net
@@ -2625,6 +2641,9 @@ iipdigital\.usembassy\.gov
 (^|\.)justmysocks1\.net
 (^|\.)juziyue\.com
 (^|\.)cdn\.jwplayer\.com
+(^|\.)kyoto-np\.co\.jp
+(^|\.)kobe-np\.co\.jp
+(^|\.)kanaloco\.jp
 (^|\.)kimootoko\.net
 (^|\.)kards\.com
 (^|\.)kfor\.com
@@ -2679,6 +2698,7 @@ iipdigital\.usembassy\.gov
 (^|\.)kxsw\.life
 (^|\.)kzaobao\.com
 (^|\.)kzeng\.info
+(^|\.)news\.livedoor\.com
 (^|\.)limedia\.tw
 (^|\.)lifesitenews\.com
 (^|\.)linux\.sb
@@ -2771,6 +2791,7 @@ iipdigital\.usembassy\.gov
 (^|\.)lzjscript\.com
 (^|\.)lzmtnews\.org
 (^|\.)leonardo\.ai
+(^|\.)mainichi\.jp
 (^|\.)mobilism\.org
 (^|\.)my-formosa\.com\.tw
 (^|\.)moneynet\.com\.tw
@@ -2946,6 +2967,12 @@ iipdigital\.usembassy\.gov
 (^|\.)myparagliding\.com
 (^|\.)mypopescu\.com
 (^|\.)myspacecdn\.com
+(^|\.)newsdig\.tbs\.co\.jp
+(^|\.)news\.ntv\.co\.jp
+(^|\.)nishinippon\.co\.jp
+(^|\.)nifty\.com
+(^|\.)www3\.nhk\.or\.jp
+(^|\.)newspicks\.com
 (^|\.)nhentai\.com
 (^|\.)nextapple\.com
 (^|\.)njavtv\.com
@@ -3063,6 +3090,7 @@ iipdigital\.usembassy\.gov
 (^|\.)nyaa\.si
 (^|\.)nybooks\.com
 (^|\.)nypost\.com
+(^|\.)okinawatimes\.co\.jp
 (^|\.)oldmapsonline\.org
 (^|\.)umap\.openstreetmap\.fr
 (^|\.)overdrive\.com
@@ -3134,6 +3162,8 @@ iipdigital\.usembassy\.gov
 ^www\.oxid\.it
 (^|\.)ow\.ly
 (^|\.)ozvoice\.org
+(^|\.)president\.jp
+(^|\.)pinview\.com\.tw
 (^|\.)pulsehknews\.com
 (^|\.)passiontimes\.hk
 (^|\.)po-kaki-to\.com
@@ -3443,6 +3473,8 @@ iipdigital\.usembassy\.gov
 ^rxhj\.net
 (^|\.)raphael\.app
 (^|\.)rule34\.us
+(^|\.)smartnews\.com
+(^|\.)slownews\.com
 (^|\.)spacedesk\.net
 (^|\.)singpao\.com\.hk
 (^|\.)shanghainationalparty\.com
@@ -3688,6 +3720,14 @@ iipdigital\.usembassy\.gov
 (^|\.)sylfoundation\.org
 (^|\.)syncback\.com
 (^|\.)sotwe\.com
+(^|\.)txbiz\.tv-tokyo\.co\.jp
+(^|\.)tokyo-np\.co\.jp
+(^|\.)thaipbsworld\.com
+(^|\.)thaiexaminer\.com
+(^|\.)thaipublica\.org
+(^|\.)taiwantimes\.com\.tw
+(^|\.)technews\.tw
+(^|\.)taronews\.tw
 (^|\.)thewitnesshk\.com
 (^|\.)thestar\.com
 (^|\.)thestandard\.com\.hk
@@ -4333,6 +4373,7 @@ iipdigital\.usembassy\.gov
 ^xxx\.xxx
 (^|\.)xxxx\.com\.au
 ^xxxymovies\.com
+(^|\.)yomiuri\.co\.jp
 (^|\.)mc\.yandex\.ru
 (^|\.)youversionapi\.com
 (^|\.)yfsp\.tv
